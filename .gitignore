@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Datos locales: perfil de Chrome, registros, audio, accesos directos
+Cam/
+*.log
+*.wav
+*.lnk
+*.tmp
+encender
+/teclas.json
+
+# Credenciales
+.env
+.env.*
+*.key
+*.pem
